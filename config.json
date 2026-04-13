@@ -1,0 +1,14 @@
+{
+    "urls": [
+        "https://example1.com",
+        "https://example2.com",
+        "https://example3.com"
+    ],
+    "concurrent_tabs": 5,
+    "settings": {
+        "max_requests_per_batch": 10,
+        "delay_between_batches": 1.0,
+        "page_load_timeout": 60,
+        "human_simulation": true
+    }
+}
